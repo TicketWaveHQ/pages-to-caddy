@@ -359,4 +359,4 @@ If a platform changes its behaviour, please open an issue with a link to the cha
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Please report security problems privately, as [SECURITY.md](SECURITY.md) describes, not in a public issue. The code is released under the MIT licence; see [LICENSE](LICENSE).
 
-Maintained by [TicketWave HQ](https://ticketwavehq.com), a UK company (Companies House 17143167).
+Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
