@@ -1,5 +1,8 @@
 # pages-to-caddy
 
+[![CI](https://github.com/TicketWaveHQ/pages-to-caddy/actions/workflows/ci.yml/badge.svg)](https://github.com/TicketWaveHQ/pages-to-caddy/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)](LICENSE)
+
 `pages-to-caddy` translates the `_headers` and `_redirects` files that Cloudflare Pages and Netlify read into Caddyfile directives. Any rule it cannot reproduce faithfully in Caddy is refused, with the file and line named, instead of being dropped or approximated.
 
 It is for anyone moving a static site from Cloudflare Pages or Netlify to a Caddy server, or serving one build from both, who wants a single source of truth for headers and redirects instead of a hand port. It is one Python file, standard library only, for Python 3.10 or later.
@@ -359,4 +362,4 @@ If a platform changes its behaviour, please open an issue with a link to the cha
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Please report security problems privately, as [SECURITY.md](SECURITY.md) describes, not in a public issue. The code is released under the MIT licence; see [LICENSE](LICENSE).
 
-Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
+Made and maintained by [Jordan Gilbert](https://ticketwavehq.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) at [TicketWave HQ](https://ticketwavehq.com/about), a UK company (Companies House 17143167).
